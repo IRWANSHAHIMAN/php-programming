@@ -1,0 +1,138 @@
+<?php
+  echo"This is an output";
+
+  //This is a comment
+
+  /*This
+    is
+    a
+    multi-line
+    comment
+    /*
+
+  // variable = a reusable container that holds data
+  $name = "Ali";      // String
+  $age = 19;          // int
+  $cgpa = 3.5;        // float
+  $price = 1.98;
+  $employed = true;   // boolean true = 1 / false = 0
+  $online = false;
+  $for_sale = false;
+
+  echo"Name: {$name}<br>";
+  echo"Age: {$age}<br>";
+  echo"CGPA: {$cgpa}<br>";
+  echo"Price \${$price}"; //Output: $1.98
+  echo"Online Status: {$online}";    //Output: 0
+
+//Example 1
+  $food = "Pizza";
+  $price = "4.99";
+  $quantity = 2;
+  $total = null;
+
+  $total = $quantity * $pizza;
+  echo"Your total is \${$total}";
+
+// Arithmetic operators + - * % / **
+
+  $x = 10;
+  $y = 2:
+  $z = null;
+
+  $z = $x + $y;  // addition
+  $z = $x - $y;  // 
+  $z = $x * $y;  // multiply
+  $z = $x ** $y; // square 
+  $z = $x / $y;  // devide 
+  $z = $x % $y;  // modulus
+?>
+
+
+// $_GET, $_POST = special variables used to collect data from an HTML form
+  //                 data is sent to the file in the action attribute of <form>
+  //                 <form action="some_file.php" method="get">
+
+    //$_GET = Data is appended to the url
+    //        NOT SECURE
+    //        char limit
+    //        Bookmark is possible w/ values
+    //        GET requests can be cached
+    //        Better for a search page
+
+    //$_POST = Data is packaged inside the body of the HTTP request
+    //         MORE SECURE
+    //         No data limit
+    //         Cannot bookmark
+    //         GET requests are not cached
+    //         Better for submitting credentials
+    
+<!Doctype html>
+  <head>Php Tutorial</head>
+  <body>
+    <form action="php_file" method="post/get">
+      <label>username: </label>
+      <input type="name" name="username"><br>
+      <>label>Password: </label>
+      <input type="password" name="password"><br>
+      <input type="submit" value="login">
+    </form>
+  </body>
+</html>
+<?php
+  echo"{$_GET[$username]}<br>";
+  echo"{$_GET[$password]}<br>";
+
+  echo"{$_POST[$username]}<br>";
+  echo"{$_POST[$password]}<br>";
+?>
+
+
+//========================================================================
+
+
+<!Doctype html>
+  <head>Php Tutorial</head>
+  <body>
+    <form action="php_file" method="post/get">
+      <label>quantity: </label>
+      <input type="text" name="quantity"><br>
+      <input type="submit" value="total">
+    </form>
+  </body>
+</html>
+<?php
+  $item = "pizza';
+  $price  = 5.99;
+  $quantity = $_POST["$quantity"];
+  $total = null;
+
+  $total = $quantity * $price;
+  echo"You have ordered {$quantity} x {$item}/s <br>";
+  echo"Your total is: \${$total}";
+?>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    
