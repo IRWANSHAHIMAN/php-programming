@@ -114,13 +114,203 @@
 
 
 
+//=====================================
+<!Doctype html>
+<html lang="en">
+  <head>
+      <meta charset="UTF-8">
+      <meta name="viewport" content="width=device-width, initial...">
+      <title>Tutorial</title>
+  </head>
+  <body>
+      <form action="php_file" meethod="post/get">
+          <label>radius: </label>
+          <input type="text" name="radius">
+          <input type="submit" value="calculate">
+      </form><br>
+  </body>
+</html>
+<?php
+
+  $radius = $_POST["radius"];
+  $circumference = null;
+  $circumference = 2 * pi() * $radius;
+  $circumference = round($circumference, 2);
+  echo"circumference= {$circumference}cm <br>";
+
+  $area = null;
+  $area = pi() * pow($radius, 2);
+  $area = round($area, 2);
+  echo"Area= {$area}cm2 <br>";
+
+  $volume = null;
+  $volume = 4/3 * pi() * pow($radius, 3);
+  $volume = round($volume, 2);
+  echo"Volume: {$volume}cm3 <br>";
+?>
+
+//============================================================
+
+<?php
+  $age = 21; --- test
+
+  if($age >= 18){
+    echo"You may enter this site";
+  } else if($age <= 0){
+    echo"That wasn't a valid age";
+  } elseif($age >= 100){
+    echo"You are too old to enter this site";
+  }else {
+    echo"You must be 18+ to enter";
+  }
+?>
+
+//==================================================================
+
+<?php
+  $adult = false;
+  if($adult){
+    echo"You may enter this site";
+  } else {
+    echo"You may be adult to enter";
+  }
+?>
+
+//===============================================================
+
+<?php
+  $hours = -10;
+  $rate = 15;
+  $weekly_pay = null;
+
+  if($hours <=0){
+    $weekly_pay = 0;
+  } elseif($hours <= 40){
+    $weekly_pay = $hours * $rate;
+  } else {
+    $weekly_pay = ($rate * 40) + (($hours - 40) * ($rate * 1.5));
+  }
+  echo"You made \${weekly_pay} this week";
+?>
+
+//======================================================================
+
+<?php
+  $temp = 15;
+  $cloudly = false;
+
+  if($temp < 0 || $temp >30){
+    echo"The weather is bed. <br>";
+  } else{
+    echo"The weather is good. <br>";
+  }
+
+  if (!$cloudly){
+    echo"It's sunny";
+  } else{
+    echo"It's cloudly";
+  }
+?>
+
+//=======================================================================
+
+<?php
+  $age = 25;
+  $citizen = true;
+
+//method 1
+  if($age >= 18 && $citizen){
+    echo"You can vote";
+  } else{
+    echo"You cannot vote";
+  }
+// method 2
+  if(!$age >= 18 || !$citizen){
+    echo"You cannot vote";
+  } else{
+    echo"You can vote";
+  }
+?>
+
+//======================================================
+
+<?php
+  $child = false;
+  $senior = false;
+  $ticker = null;
+
+  if($child || $senior){
+    $ticket = 10;
+  } else{
+    $ticket = 15;
+  }
+
+  echo"The ticket price is \${$ticket}";
+?>
+
+//==================================================
+
+<?php
+  $grade = "A/B/C/.";
+
+// method 1
+  if($grade == "A"){
+    echo"You did great";
+  } elseif($grade == "B"){
+    echo"You did good";
+  } elseif($grade == "C"){
+    echo"You did okay";
+  } elseif($grade == "D"){
+    echo"You did poorly";
+  } elseif($grade == "F"){
+    echo"You failed";
+  } else{
+    echo"{$grade} is not a valid grade";
+  }
+
+  echo"You result is {$grade}";
+
+// method 2
+  $grade = "A";
+
+  switch($grade){
+    case "A":
+        echo"You did great";break;
+    case "B":
+        echo"You did good"; break;
+    case "C":
+        echo"You did okay"; break;
+    case "D":
+        echo"You did poorly"; break;
+    case "F":
+        echo"You failed"; break;
+    default:
+        echo"{$grade} is not valid grade";
+  }
+?>
 
 
+//=================================================
+<?php
+  $date = date(1);
 
-
-
-
-
+  case($date){
+      case "Monday":
+            echo"I hate Mondays"; break;
+      case "Thuesday":
+            echo"It is Taco Tuesday!"; break;
+      case "Wednesday":
+            echo"The work week is half over!"; break;
+      case "Thursday":
+            echo"It's almost the weekend!"; break;
+      case "Friday":
+            echo"The weekend here!"; break;
+      case "Saturday":
+            echo"Time to party!"; break;
+      case "Sunday":
+            echo"Time to relax!";
+  }
+?>
 
 
 
