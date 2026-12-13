@@ -16,7 +16,7 @@ Beginner-friendly Polytechnic revision notes with definitions, syntax, examples,
 | Data and reuse | [8. Arrays](#8-arrays) · [9. Sorting](#9-array-sorting) · [10. Functions](#10-functions) |
 | Web development | [11. Forms](#11-web-forms) · [12. Validation](#12-form-validation) |
 | User state | [13. Cookies](#13-cookies) · [14. Sessions](#14-sessions) · [15. Login](#15-login-session) |
-| Revision | [16. Tutorial solutions](#16-tutorial-solutions) · [17. Exam cheat sheet](#17-exam-cheat-sheet) · [18. Practice questions](#18-practice-questions) |
+| Revision | [16. Tutorial solutions](#16-tutorial-solutions) · [17. Exam cheat sheet](#17-exam-cheat-sheet) |
 
 ## 1. Introduction to PHP
 
