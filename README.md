@@ -1,4 +1,4 @@
-# 🐘 PHP Programming Notes
+# 🐘 PHP Programming
 
 **DFP40443 — Full Stack Web Development | Chapter 2 (Part 1)**
 
